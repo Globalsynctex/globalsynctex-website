@@ -717,6 +717,18 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
 .gbr-cta.primary{background:var(--brand);color:#fff}
 .gbr-th[aria-current="true"]{border-color:var(--signal)}
 ::selection{background:rgba(37,99,235,.2)}
+
+/* buyer-trust quick fixes */
+.brand img{width:56px;height:56px}
+@media (max-width:440px){.brand img{width:46px;height:46px}}
+.site-foot .brand img{width:60px;height:60px}
+.derisk{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--muted)}
+.derisk li{display:flex;align-items:center;gap:7px}
+.derisk li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/10px no-repeat}
+.derisk li.more::before{display:none}
+.derisk a{color:var(--brand);font-weight:600}
+.reply-note{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.card.call .row{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 </style>
 </head>
 <body>
@@ -754,7 +766,14 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
           <a class="btn line-light" href="https://wa.me/919082227801" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20z"/></svg>
             WhatsApp +91 90822 27801</a>
+          <a class="btn line-light" href="#book-call">Book a 20-min call</a>
         </div>
+        <ul class="derisk" aria-label="How we take the risk out">
+          <li>Mills visited before we recommend them</li>
+          <li>Lab-tested before bulk</li>
+          <li>AQL inspection before shipment</li>
+          <li class="more"><a href="#process">See how we work &rarr;</a></li>
+        </ul>
         <div class="xp"><span class="label">Founder&rsquo;s experience</span><b>Bombay Dyeing</b><b>Donear Industries</b><b>Banswara Syntex</b></div>
       </div>
       <div class="tags" aria-label="Example of a technical brief we source against">
@@ -1358,6 +1377,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
         <div class="markets"><span class="label">Markets we serve</span>
           <span class="chip">USA</span><span class="chip">Canada</span><span class="chip">UK</span><span class="chip">Europe</span><span class="chip">Latin America</span>
         </div>
+        <p style="margin:18px 0 0"><a class="btn primary" href="Global_Synctex_Solutions_Company_Profile.pdf" download>Download our company profile (PDF, 1 page)</a></p>
         <div class="network" id="network">
           <h3>Our mill network</h3>
           <p>We work with four vetted Indian mills and garment units across North India, Surat, Mumbai and Tiruppur, specialising in technical wovens, knits, coated and laminated fabrics. Every mill is visited before we recommend it, and we hold its current certificates and audit reports. Built on our founder&rsquo;s 25+ years inside Indian mills, including Bombay Dyeing, Donear and Banswara Syntex.</p>
@@ -1383,6 +1403,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
           <div class="qa"><h3>What can you source from India?</h3><p>Outdoor and performance fabrics and garments: shells, softshell, insulation, hiking, cycling, swim, resort wear and base layers. We also source hi-vis safety fabrics (EN 20471), coated and laminated fabrics including PUL and TPU laminates, suiting, shirting and medical uniform fabrics. See our <a href="#source">outerwear &amp; outdoor deck</a> and <a href="#briefs">workwear deck</a>.</p></div>
           <div class="qa"><h3>What minimum order quantities apply?</h3><p>MOQs depend on the mill, the construction and the finish. Every option we send includes the mill&rsquo;s MOQ, price and lead time so you can compare them side by side.</p></div>
           <div class="qa"><h3>How do you check quality?</h3><p>We agree test methods and pass levels before bulk, collect lab reports, and inspect at the factory against your approved sample and AQL level before shipment.</p></div>
+          <div class="qa"><h3>How do you charge for your service?</h3><p>We agree our fee with you in writing before sampling starts. Depending on the order, it is a commission on the mill price, a flat project fee, or a mix of both. Our guide <a href="textile-sourcing-agent-india-commission-fees.html">What does a textile sourcing agent in India charge?</a> explains how each model works and what the fee should cover.</p></div>
           <div class="qa"><h3>Do you offer eco-friendly and PFAS-free fabrics?</h3><p>Yes. We promote eco-friendly options with every enquiry: GRS recycled polyester and nylon, recycled TPU membranes, PFC-free (C0) DWR, OEKO-TEX tested fabrics, lyocell and organic cotton. We share each supplier&rsquo;s certificates with the quotation.</p></div>
           <div class="qa"><h3>Do your partner mills have social compliance audits?</h3><p>Many do, and we check before shortlisting. With each quotation we tell you which audits the mill holds (for example amfori BSCI, SMETA, WRAP or SA8000) and share the current report or certificate.</p></div>
           <div class="qa"><h3>How do I start?</h3><p>Send one fabric or product brief through the enquiry form, WhatsApp or email. We come back with Indian options to compare.</p></div>
@@ -1447,6 +1468,9 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
                 <li>Quantity, target price and delivery date</li>
               </ol>
             </div>
+            <div class="card call" id="book-call"><span class="label">Book a 20-minute call</span><div class="val" style="font-size:17px">Talk through your brief on a video call</div>
+              <p>Send us two or three times that suit you, with your time zone, and we&rsquo;ll send a meeting invite (Zoom, Teams or Google Meet). Calls are free and carry no commitment.</p>
+              <div class="row"><a class="btn primary" href="https://wa.me/919082227801?text=Hello%20Vaishali%2C%20I%20would%20like%20to%20book%20a%2020-minute%20video%20call%20about%20a%20sourcing%20brief.%20My%20company%3A%20%20%7C%20Country%2Ftime%20zone%3A%20%20%7C%20Times%20that%20suit%20me%3A%20" target="_blank" rel="noopener">Request a call on WhatsApp</a><a class="mini" href="#enq-h">Or ask in the enquiry form</a></div></div>
             <div class="card"><span class="label">Email</span><div class="val">vaishalik@globalsynctex.com</div>
               <div class="row"><button class="mini" type="button" data-copy="vaishalik@globalsynctex.com">Copy email</button><a class="mini" href="mailto:vaishalik@globalsynctex.com">Open email app</a></div></div>
             <div class="card"><span class="label">WhatsApp &amp; phone</span><div class="val">+91 90822 27801</div>
@@ -1527,6 +1551,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
       <a href="https://www.linkedin.com/in/vaishali-khairnar-05a5b253/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="how-to-choose-textile-sourcing-agent-india.html">How to choose a sourcing agent</a>
       <a href="textile-sourcing-agent-india-commission-fees.html">Sourcing agent fees</a>
+      <a href="Global_Synctex_Solutions_Company_Profile.pdf" download>Company profile (PDF)</a>
       <a href="#privacy">Privacy Policy</a>
       <a href="#terms">Terms of Use</a>
     </div>
