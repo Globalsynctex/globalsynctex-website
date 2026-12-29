@@ -146,4 +146,22 @@
     <loc>https://globalsynctex.com/textile-sourcing-agent-india-commission-fees.html</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
+  <url>
+    <loc>https://globalsynctex.com/network.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globalsynctex.com/testing.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globalsynctex.com/privacy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

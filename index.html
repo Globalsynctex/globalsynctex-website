@@ -730,6 +730,14 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
 .reply-note{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
 .card.call .row{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 </style>
+<style>
+.ws-real .swipe-hint{display:none;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted);margin:10px 0 0}
+@media (max-width:700px){
+  .ws-real .ws-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .ws-real .ws-grid .ws-card{flex:0 0 84%;scroll-snap-align:center}
+  .ws-real .swipe-hint{display:block}
+}
+</style>
 </head>
 <body>
 
@@ -972,6 +980,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
           <figure class="ws-card"><img src="sample-workwear-03.webp" alt="Hi-vis T-shirt sample: Polyester - CICLO Technology" width="1600" height="1200" loading="lazy" decoding="async"><figcaption><b>Polyester - CICLO Technology</b><span>Finishes: UV 50+ | Antimicrobial</span></figcaption></figure>
           <figure class="ws-card"><img src="sample-workwear-04.webp" alt="Softshell vest samples: 100% Polyester - TPU Bonded Softshell Fabric." width="1600" height="1200" loading="lazy" decoding="async"><figcaption><b>100% Polyester - TPU Bonded Softshell Fabric.</b><span>Outside Finish: Durable Water Repellent</span><span>Inside Finish: Wicking</span></figcaption></figure>
         </div>
+        <p class="swipe-hint">Swipe to see all four &rarr;</p>
         <div class="gbr-actions"><a class="gbr-cta secondary" href="#enquire">Send your workwear requirements</a></div>
       </div>
     </div>
@@ -1046,251 +1055,24 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
     </div>
   </section>
 
-  <section class="sec" id="network" aria-labelledby="net-h">
-  <style>
-    .net-grid{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .net-card{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:12px;min-width:0;border-top:3px solid var(--brand)}
-    .net-tag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-    .net-card h3{font-size:19px;font-weight:650;line-height:1.3;margin:0}
-    .net-card ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15.5px;line-height:1.55}
-    .net-card ul li::marker{color:var(--brand)}
-    .net-why{margin:auto 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;line-height:1.55;color:var(--muted)}
-    .net-why b{color:var(--ink)}
-    .net-wide{grid-column:1/-1}
-    .net-wide ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
-    @media (max-width:900px){.net-wide ul{grid-template-columns:1fr}}
-    .net-strip{margin-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-    .net-stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-    .net-stat b{display:block;font-size:17px;line-height:1.3}
-    .net-stat span{font-size:14px;color:var(--muted);line-height:1.45}
-    .net-note{margin-top:18px;font-size:14.5px;line-height:1.6;color:var(--muted)}
-    @media (max-width:900px){.net-grid{grid-template-columns:1fr}.net-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media (max-width:480px){.net-strip{grid-template-columns:1fr}}
-  </style>
+    <section class="sec" id="network" aria-labelledby="net-h">
     <div class="wrap">
       <div class="sec-label"><span class="num">04</span><span class="label">Mill capabilities</span></div>
       <div style="min-width:0">
         <h2 id="net-h">A sourcing network built on India&rsquo;s strongest technical mills</h2>
-        <p class="intro">We don&rsquo;t source from whoever answers the phone. Our partner network includes some of India&rsquo;s most established technical-textile manufacturers: vertically integrated synthetic weavers, engineered-fabric specialists and dedicated coating and lamination houses. Here is what that network can do, category by category.</p>
-
-        <div class="net-strip" role="list">
-          <div class="net-stat" role="listitem"><b>Yarn to finished roll</b><span>Weaving, dyeing, functional finishing, coating and lamination, all within the network</span></div>
-          <div class="net-stat" role="listitem"><b>Nylon &amp; polyester filament</b><span>Including stretch, ripstop and recycled (GRS) options</span></div>
-          <div class="net-stat" role="listitem"><b>Up to 126&Prime; wide</b><span>Coating and lamination widths from 42 to 126 inches</span></div>
-          <div class="net-stat" role="listitem"><b>Certified partners</b><span>ISO 9001, GRS and Sedex-registered mills in the network</span></div>
-        </div>
-
-        <div class="net-grid">
-          <article class="net-card">
-            <span class="net-tag">Category 1</span>
-            <h3>Outdoor &amp; performance wovens</h3>
-            <ul>
-              <li>Large, modern synthetic weaving capacity in polyester, nylon and their stretch versions, built for outerwear and sportswear</li>
-              <li>Finishes for breathability, water resistance and wind resistance</li>
-              <li>Part of vertically integrated groups that supply major international apparel brands</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> consistent bulk quality and repeatable shade and handle from season to season, not one-off lots.</p>
-          </article>
-
-          <article class="net-card">
-            <span class="net-tag">Category 2</span>
-            <h3>Engineered technical fabrics</h3>
-            <ul>
-              <li>Woven, coated and laminated nylon and polyester filament fabrics engineered to a performance target</li>
-              <li>Built to measured tensile strength, tear strength, abrasion resistance, air permeability and waterproofing</li>
-              <li>A deep library of proven constructions serving outdoor, industrial, automotive and defence-grade applications</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> you brief us a performance spec, and we match it to a construction that has already been proven in demanding end uses.</p>
-          </article>
-
-          <article class="net-card">
-            <span class="net-tag">Category 3</span>
-            <h3>Coating, lamination &amp; membranes</h3>
-            <ul>
-              <li>Solvent-free hot-melt coating and PUR lamination</li>
-              <li>TPU, TPE, PTFE and PE membranes; fabric-to-fabric, fabric-to-foam and fabric-to-membrane bonding</li>
-              <li>Custom constructions developed to your waterproof, breathable or FR requirement</li>
-              <li>Fast turnaround: lamination job work typically completed 7&ndash;10 days after the base fabric arrives</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> 2-layer, 2.5-layer and 3-layer shells and laminated workwear fabrics sourced in India, with the base fabric and the laminator coordinated by one agent.</p>
-          </article>
-
-          <article class="net-card">
-            <span class="net-tag">Category 4</span>
-            <h3>Workwear &amp; protective</h3>
-            <ul>
-              <li>Fire-retardant, waterproof and breathable laminates developed specifically for workwear</li>
-              <li>High-tenacity, abrasion-resistant coated wovens for heavy-duty use</li>
-              <li>Mills with experience supplying industrial and defence-grade fabric programmes</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> protective fabrics from mills that already engineer to strict performance specs, with test reports shared before bulk.</p>
-          </article>
-
-          <article class="net-card">
-            <span class="net-tag">Category 5</span>
-            <h3>Sustainable technical fabrics</h3>
-            <ul>
-              <li>GRS-certified recycled polyester inputs with scope certificates</li>
-              <li>Solvent-free coating that uses no water or solvent carriers</li>
-              <li>Mills investing in energy- and water-efficient production and waste reduction</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> lower-impact options you can document, with certificates shared alongside each quotation.</p>
-          </article>
-
-          <article class="net-card">
-            <span class="net-tag">Category 6</span>
-            <h3>Quality systems &amp; compliance</h3>
-            <ul>
-              <li>ISO 9001:2015 quality management and Sedex-registered partners</li>
-              <li>Mill laboratories and in-house fabric inspection</li>
-              <li>Membership of the Indian Technical Textile Association within the network</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> quality is controlled at the mill and checked again by us against your approved sample and AQL level.</p>
-          </article>
-
-          <article class="net-card net-wide">
-            <span class="net-tag">Category 7</span>
-            <h3>Functional finishes</h3>
-            <ul>
-              <li>Fluorine-free (C0) durable water repellency, a PFAS-free alternative to C6 and C8 chemistry</li>
-              <li>Antimicrobial and anti-odour treatments for base layers, activewear and uniforms</li>
-              <li>Moisture-management finishes that wick sweat and speed up drying</li>
-              <li>PU coating and calendering for water resistance, lower air permeability and a smooth, down-proof face</li>
-              <li>Finishing chemistry from established Indian textile-chemical specialists, applied at our partner mills</li>
-            </ul>
-            <p class="net-why"><b>What it means for you:</b> the performance finish your spec calls for, from fluorine-free DWR to odour control, applied in India and supported by wash-durability test reports.</p>
-          </article>
-        </div>
-
-        <p class="net-note">Partner mill names, certificates and capability documents are shared with each quotation. Capabilities vary by mill, and every claim is confirmed by testing for your specific order.</p>
+        <p class="intro">We don&rsquo;t source from whoever answers the phone. Our partner network includes some of India&rsquo;s most established technical-textile manufacturers: vertically integrated synthetic weavers, engineered-fabric specialists and dedicated coating and lamination houses &mdash; yarn to finished roll, nylon and polyester filament including stretch, ripstop and recycled, and coating and lamination up to 126&Prime; wide.</p>
+        <p class="intro"><a href="network.html">See what the network can do, category by category &rarr;</a></p>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="testing" aria-labelledby="test-h">
+    <section class="sec" id="testing" aria-labelledby="test-h">
     <div class="wrap">
       <div class="sec-label"><span class="num">05</span><span class="label">Testing &amp; compliance</span></div>
       <div style="min-width:0">
         <h2 id="test-h">We speak the language of your QA team</h2>
-        <p class="intro">Performance claims mean little without a test method behind them. We agree the methods and pass levels with you up front, then collect lab reports from the mill or an independent lab before bulk starts.</p>
-        <div class="table-wrap">
-          <table class="tests">
-            <caption class="label">Common performance tests we work with</caption>
-            <thead><tr><th scope="col">Property</th><th scope="col">Typical method</th><th scope="col">Where it matters</th><th scope="col">Typical target</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Waterproofness (hydrostatic head)</th><td>ISO 811</td><td>Rain shells, hardshells</td><td>10,000&ndash;20,000 mm</td></tr>
-              <tr><th scope="row">Breathability (MVTR)</th><td>ASTM E96 in India; JIS L1099 B1 through an international lab when your brand requires it</td><td>Hardshells, trail shells</td><td>Per buyer spec</td></tr>
-              <tr><th scope="row">Water repellency (spray)</th><td>ISO 4920 / AATCC 22</td><td>DWR-finished outerwear</td><td>Per buyer spec, before and after washing</td></tr>
-              <tr><th scope="row">Abrasion (Martindale)</th><td>ISO 12947-2</td><td>Trek pants, workwear</td><td>30,000+ rubs</td></tr>
-              <tr><th scope="row">UV protection</th><td>AATCC 183</td><td>Hiking, swim, resort</td><td>UPF 50+</td></tr>
-              <tr><th scope="row">Stretch &amp; recovery</th><td>EN 14704-1 / ASTM D2594</td><td>Swim, cycling, softshell</td><td>Per buyer spec</td></tr>
-              <tr><th scope="row">Colourfastness, chlorinated water</th><td>ISO 105-E03</td><td>Swimwear</td><td>Per buyer spec</td></tr>
-              <tr><th scope="row">Colourfastness, washing &amp; light</th><td>ISO 105-C06 / ISO 105-B02</td><td>All apparel</td><td>Per buyer spec</td></tr>
-              <tr><th scope="row">Pilling</th><td>ISO 12945-2</td><td>Knits, fleece, base layers</td><td>Per buyer spec</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="docs">
-          <h3>Documents we collect with each quotation</h3>
-          <ul>
-            <li><b>Test reports</b><span>Lab results against the methods agreed with you</span></li>
-            <li><b>Recycled content</b><span>GRS scope and transaction certificates where recycled fibre is claimed</span></li>
-            <li><b>Chemical safety</b><span>OEKO-TEX certificates and restricted-substance declarations</span></li>
-            <li><b>PFAS-free finishes</b><span>Supplier confirmation for PFC-free (C0) DWR</span></li>
-            <li><b>Traceability data</b><span>Fibre, yarn and fabric origin, increasingly needed for digital product passports</span></li>
-            <li><b>Social compliance</b><span>The mill&rsquo;s current social audit report or certificate, where it holds one</span></li>
-          </ul>
-          <p>Availability depends on each mill. We tell you what a supplier can and cannot provide before you commit.</p>
-        </div>
-        <div class="ftr" id="test-reports">
-          <span class="label">Example documents</span>
-          <h3>Sample finish fabric test reports, quality by quality</h3>
-          <p class="ftr-intro">Each quality gets its own test plan. We pick the tests from the garment type, end use, GSM range and finish, and set an indicative pass level for each one. These are examples: the result columns are blank for the laboratory to fill in, and supplier and quality details are blurred.</p>
-          <ul class="ftr-where">
-            <li><b class="t-in">In-house (mill lab)</b><span>Construction checks, strength, abrasion, pilling, shrinkage, wash and rub fastness, pH and spray rating, checked in the mill&rsquo;s own laboratory.</span></li>
-            <li><b class="t-3p">Third-party lab (India)</b><span>Performance, light fastness, flammability, antibacterial, UPF and chemical tests, at an independent NABL-accredited laboratory in India.</span></li>
-            <li><b class="t-by">As per buyer requirement only</b><span>Specialist tests such as Ret / Rct breathability, JIS MVTR, hi-vis and EN 343 classification, arranged through an overseas laboratory only when your specification asks for them.</span></li>
-          </ul>
-          <ul class="ftr-stats">
-            <li><b>34</b><span>product qualities</span></li>
-            <li><b>30&ndash;47</b><span>tests per report</span></li>
-            <li><b>5</b><span>test groups: construction, mechanical, functional, colour fastness, chemical</span></li>
-          </ul>
-          <div class="ftr-ctas">
-            <a class="gbr-cta primary" href="Global_Synctex_Finish_Fabric_Test_Reports.pdf" download>Download all 34 reports (PDF, 0.8 MB)</a>
-          </div>
-          <details class="ftr-list">
-            <summary>See all 34 reports and download one</summary>
-            <div class="table-wrap">
-              <table class="ftr-table">
-                <caption class="label">Finish fabric test reports by quality</caption>
-                <thead><tr><th scope="col">Report</th><th scope="col">Product</th><th scope="col">Garment</th><th scope="col">GSM</th><th scope="col">Finish / treatment</th><th scope="col">Tests</th><th scope="col"><span class="sr-only">Download</span></th></tr></thead>
-                <tbody>
-                <tr class="grp"><th scope="rowgroup" colspan="7">Outdoor &amp; performance</th></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-01_Ultralight_Windbreaker.pdf" download>GSS-FTR-01</a></th><td>Ultralight Windbreaker</td><td>Jacket</td><td class="num">36–75</td><td>WR / Ciré / FFDWR / Acrylic coating</td><td class="num">38</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-01_Ultralight_Windbreaker.pdf" download aria-label="Download GSS-FTR-01 Ultralight Windbreaker test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-02_Packable_Puffer_Insulation.pdf" download>GSS-FTR-02</a></th><td>Packable Puffer / Insulation</td><td>Jacket</td><td class="num">75–130</td><td>FFDWR / Acrylic coating / Ciré / MM / DWR</td><td class="num">45</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-02_Packable_Puffer_Insulation.pdf" download aria-label="Download GSS-FTR-02 Packable Puffer / Insulation test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-03_Technical_Hardshell_Rain_Jacket.pdf" download>GSS-FTR-03</a></th><td>Technical Hardshell / Rain Jacket</td><td>Jacket</td><td class="num">104–170</td><td>FFDWR / Ciré / MM / DWR / AMDWR</td><td class="num">45</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-03_Technical_Hardshell_Rain_Jacket.pdf" download aria-label="Download GSS-FTR-03 Technical Hardshell / Rain Jacket test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-04_Stretch_Softshell_Jacket.pdf" download>GSS-FTR-04</a></th><td>Stretch Softshell Jacket</td><td>Jacket</td><td class="num">170–182</td><td>AMDWR / MMT</td><td class="num">36</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-04_Stretch_Softshell_Jacket.pdf" download aria-label="Download GSS-FTR-04 Stretch Softshell Jacket test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-05_Tech_Utility_Anorak.pdf" download>GSS-FTR-05</a></th><td>Tech Utility Anorak</td><td>Jacket</td><td class="num">130–178</td><td>MM / DWR / AMDWR / MMT</td><td class="num">42</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-05_Tech_Utility_Anorak.pdf" download aria-label="Download GSS-FTR-05 Tech Utility Anorak test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-06_Trekking_Trousers.pdf" download>GSS-FTR-06</a></th><td>Trekking Trousers</td><td>Bottoms</td><td class="num">112–178</td><td>MM / DWR / AMDWR / MMT</td><td class="num">43</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-06_Trekking_Trousers.pdf" download aria-label="Download GSS-FTR-06 Trekking Trousers test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-07_Cargo_Utility_Trousers.pdf" download>GSS-FTR-07</a></th><td>Cargo / Utility Trousers</td><td>Bottoms</td><td class="num">130–182</td><td>MM / DWR / AMDWR / MMT</td><td class="num">43</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-07_Cargo_Utility_Trousers.pdf" download aria-label="Download GSS-FTR-07 Cargo / Utility Trousers test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-08_Lightweight_Shell_Jacket.pdf" download>GSS-FTR-08</a></th><td>Lightweight Shell Jacket</td><td>Jacket</td><td class="num">72–81</td><td>DWR (C0) / Ciré / FFDWR / MMT / AO</td><td class="num">35</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-08_Lightweight_Shell_Jacket.pdf" download aria-label="Download GSS-FTR-08 Lightweight Shell Jacket test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-09_Bomber_Jacket.pdf" download>GSS-FTR-09</a></th><td>Bomber Jacket</td><td>Jacket</td><td class="num">110–135</td><td>MMT / Anti-microbial / MM</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-09_Bomber_Jacket.pdf" download aria-label="Download GSS-FTR-09 Bomber Jacket test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-10_Track_Jacket.pdf" download>GSS-FTR-10</a></th><td>Track Jacket</td><td>Jacket</td><td class="num">110–119</td><td>MMT / Anti-microbial</td><td class="num">34</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-10_Track_Jacket.pdf" download aria-label="Download GSS-FTR-10 Track Jacket test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-11_Training_Active_Shell.pdf" download>GSS-FTR-11</a></th><td>Training / Active Shell</td><td>Jacket</td><td class="num">135–155</td><td>MMT / MM</td><td class="num">36</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-11_Training_Active_Shell.pdf" download aria-label="Download GSS-FTR-11 Training / Active Shell test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-12_Hybrid_Overshirt.pdf" download>GSS-FTR-12</a></th><td>Hybrid Overshirt</td><td>Overshirt</td><td class="num">110–155</td><td>MMT / Anti-microbial / MM</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-12_Hybrid_Overshirt.pdf" download aria-label="Download GSS-FTR-12 Hybrid Overshirt test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-13_Active_Jogger_Pant.pdf" download>GSS-FTR-13</a></th><td>Active Jogger Pant</td><td>Bottoms</td><td class="num">110–135</td><td>MMT / Anti-microbial / MM</td><td class="num">41</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-13_Active_Jogger_Pant.pdf" download aria-label="Download GSS-FTR-13 Active Jogger Pant test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-14_Stretch_Cargo_Trousers.pdf" download>GSS-FTR-14</a></th><td>Stretch Cargo Trousers</td><td>Bottoms</td><td class="num">135–155</td><td>MMT / MM</td><td class="num">37</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-14_Stretch_Cargo_Trousers.pdf" download aria-label="Download GSS-FTR-14 Stretch Cargo Trousers test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-15_Sustainable_Windbreaker.pdf" download>GSS-FTR-15</a></th><td>Sustainable Windbreaker</td><td>Jacket</td><td class="num">88–105</td><td>DWR (C0) / MM / MMT</td><td class="num">41</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-15_Sustainable_Windbreaker.pdf" download aria-label="Download GSS-FTR-15 Sustainable Windbreaker test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-16_Insulated_Vest.pdf" download>GSS-FTR-16</a></th><td>Insulated Vest</td><td>Vest</td><td class="num">105–123</td><td>MM / MMT / FFDWR</td><td class="num">41</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-16_Insulated_Vest.pdf" download aria-label="Download GSS-FTR-16 Insulated Vest test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-17_Lifestyle_Parka.pdf" download>GSS-FTR-17</a></th><td>Lifestyle Parka</td><td>Jacket</td><td class="num">116–157</td><td>MM / FFDWR / MMT</td><td class="num">39</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-17_Lifestyle_Parka.pdf" download aria-label="Download GSS-FTR-17 Lifestyle Parka test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-18_Stretch_Performance_Jacket.pdf" download>GSS-FTR-18</a></th><td>Stretch Performance Jacket</td><td>Jacket</td><td class="num">157</td><td>MMT</td><td class="num">30</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-18_Stretch_Performance_Jacket.pdf" download aria-label="Download GSS-FTR-18 Stretch Performance Jacket test report, PDF 66 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-19_Utility_Jacket.pdf" download>GSS-FTR-19</a></th><td>Utility Jacket</td><td>Jacket</td><td class="num">118–157</td><td>MM / FFDWR / MMT</td><td class="num">39</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-19_Utility_Jacket.pdf" download aria-label="Download GSS-FTR-19 Utility Jacket test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-20_Performance_Jogger_Pant.pdf" download>GSS-FTR-20</a></th><td>Performance Jogger Pant</td><td>Bottoms</td><td class="num">118–157</td><td>MM / FFDWR / MMT</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-20_Performance_Jogger_Pant.pdf" download aria-label="Download GSS-FTR-20 Performance Jogger Pant test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-21_Cargo_Trekking_Pant.pdf" download>GSS-FTR-21</a></th><td>Cargo / Trekking Pant</td><td>Bottoms</td><td class="num">116–157</td><td>MM / FFDWR / MMT</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-21_Cargo_Trekking_Pant.pdf" download aria-label="Download GSS-FTR-21 Cargo / Trekking Pant test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-22_Thermal_Midlayer.pdf" download>GSS-FTR-22</a></th><td>Thermal Midlayer</td><td>Midlayer</td><td class="num">125–310</td><td>Brushed / fleece (thermal insulation)</td><td class="num">31</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-22_Thermal_Midlayer.pdf" download aria-label="Download GSS-FTR-22 Thermal Midlayer test report, PDF 66 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-23_Softshell.pdf" download>GSS-FTR-23</a></th><td>Softshell</td><td>Jacket</td><td class="num">220–320</td><td>Bonded laminate + WR finish; wind resistant</td><td class="num">38</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-23_Softshell.pdf" download aria-label="Download GSS-FTR-23 Softshell test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-24_Waterproof_Shell.pdf" download>GSS-FTR-24</a></th><td>Waterproof Shell</td><td>Jacket</td><td class="num">130–220</td><td>PU/TPU membrane laminate; 13 mm taped seams</td><td class="num">41</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-24_Waterproof_Shell.pdf" download aria-label="Download GSS-FTR-24 Waterproof Shell test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-25_Ultralight_Ripstop.pdf" download>GSS-FTR-25</a></th><td>Ultralight Ripstop</td><td>Accessories / Shell</td><td class="num">17–68</td><td>Silicone or PU coating (PU4000)</td><td class="num">37</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-25_Ultralight_Ripstop.pdf" download aria-label="Download GSS-FTR-25 Ultralight Ripstop test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-26_Cycling_Apparel.pdf" download>GSS-FTR-26</a></th><td>Cycling Apparel</td><td>Top / Jersey</td><td class="num">94–110</td><td>Breathable, quick-dry mesh (4-way stretch)</td><td class="num">38</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-26_Cycling_Apparel.pdf" download aria-label="Download GSS-FTR-26 Cycling Apparel test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-27_Cotton_Membrane_Shell.pdf" download>GSS-FTR-27</a></th><td>Cotton Membrane Shell</td><td>Jacket</td><td class="num">180–260</td><td>PU/TPU breathable membrane laminate</td><td class="num">41</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-27_Cotton_Membrane_Shell.pdf" download aria-label="Download GSS-FTR-27 Cotton Membrane Shell test report, PDF 67 KB">PDF</a></td></tr>
-                </tbody>
-                <tbody>
-                <tr class="grp"><th scope="rowgroup" colspan="7">Workwear &amp; hi-vis</th></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-28_High_Visibility.pdf" download>GSS-FTR-28</a></th><td>High-Visibility</td><td>Jacket / Work top</td><td class="num">300</td><td>Soil-release finish; hi-vis (EN ISO 20471)</td><td class="num">36</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-28_High_Visibility.pdf" download aria-label="Download GSS-FTR-28 High-Visibility test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-29_Sustainable_High_Duty.pdf" download>GSS-FTR-29</a></th><td>Sustainable High-Duty</td><td>Shirt / Polo</td><td class="num">150</td><td>UV protection + antimicrobial; hi-vis</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-29_Sustainable_High_Duty.pdf" download aria-label="Download GSS-FTR-29 Sustainable High-Duty test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-30_Tear_Resistant.pdf" download>GSS-FTR-30</a></th><td>Tear-Resistant</td><td>Jacket</td><td class="num">243</td><td>Moisture management; tear resistant</td><td class="num">36</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-30_Tear_Resistant.pdf" download aria-label="Download GSS-FTR-30 Tear-Resistant test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-31_Industrial_Rainwear.pdf" download>GSS-FTR-31</a></th><td>Industrial Rainwear</td><td>Jacket / Trousers</td><td class="num">130–220</td><td>PU coating or PU/TPU laminate; hi-vis; sealed seams</td><td class="num">47</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-31_Industrial_Rainwear.pdf" download aria-label="Download GSS-FTR-31 Industrial Rainwear test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-32_Comfort_Hi_Vis.pdf" download>GSS-FTR-32</a></th><td>Comfort Hi-Vis</td><td>Top</td><td class="num">160–220</td><td>Moisture wicking + UV protection (+ antimicrobial); hi-vis</td><td class="num">45</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-32_Comfort_Hi_Vis.pdf" download aria-label="Download GSS-FTR-32 Comfort Hi-Vis test report, PDF 68 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-33_Sustainable_Safety.pdf" download>GSS-FTR-33</a></th><td>Sustainable Safety</td><td>Jacket / Shirt</td><td class="num">200–280</td><td>UPF 50+ + antimicrobial; hi-vis</td><td class="num">40</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-33_Sustainable_Safety.pdf" download aria-label="Download GSS-FTR-33 Sustainable Safety test report, PDF 67 KB">PDF</a></td></tr>
-<tr><th scope="row"><a href="test-reports/GSS-FTR-34_Industrial_Wash.pdf" download>GSS-FTR-34</a></th><td>Industrial-Wash</td><td>Jacket / Coverall</td><td class="num">240–300</td><td>Antimicrobial + UV finish; 60°C industrial-wash durable</td><td class="num">37</td><td><a class="ftr-dl" href="test-reports/GSS-FTR-34_Industrial_Wash.pdf" download aria-label="Download GSS-FTR-34 Industrial-Wash test report, PDF 67 KB">PDF</a></td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="ftr-note">Finish abbreviations: WR / DWR water repellent; FFDWR and DWR (C0) fluorine-free water repellent; AMDWR anti-microbial plus water repellent; Ciré calendered; MM moisture management; MMT mechanical stretch; AO anti-odour. Pass levels are indicative industry benchmarks and are replaced with your own specification before testing. Each test in the reports is marked In-house (mill lab), Third-party lab (India), As per buyer requirement only, or Document review for certificate checks.</p>
-          </details>
-        </div>
-        <div class="resp" id="responsible">
-          <div class="card">
-            <span class="label">Certifications we verify</span>
-            <h3>Product &amp; factory standards</h3>
-            <p>We ask every shortlisted mill which of these it holds and send you the valid certificate, with its scope and expiry date, alongside the quotation.</p>
-            <div class="chips"><span class="chip">GRS</span><span class="chip">RCS</span><span class="chip">OCS</span><span class="chip">GOTS</span><span class="chip">OEKO-TEX STANDARD 100</span><span class="chip">bluesign&reg;</span><span class="chip">ISO 9001</span><span class="chip">ISO 14001</span><span class="chip">ZDHC MRSL</span></div>
-          </div>
-          <div class="card">
-            <span class="label">Responsible sourcing</span>
-            <h3>Social &amp; labour compliance</h3>
-            <p>US, UK and EU buyers need proof that fabric is made in safe, fair workplaces. We check which audits a mill holds before we put it on your shortlist.</p>
-            <div class="chips"><span class="chip">amfori BSCI</span><span class="chip">SMETA (Sedex)</span><span class="chip">WRAP</span><span class="chip">SA8000</span><span class="chip">Higg FEM / FSLM</span></div>
-            <ul class="code">
-              <li>No forced, bonded or child labour</li>
-              <li>Wages and working hours as required by Indian law</li>
-              <li>Safe buildings, fire safety and protective equipment</li>
-              <li>Any subcontracting disclosed to you in advance</li>
-            </ul>
-          </div>
-        </div>
-        <p class="resp-note"><b>Our rule:</b> we only name a certification or audit for a mill when we hold its current certificate or report, and we share it with you so you can check it with the issuing body.</p>
+        <p class="intro">Performance claims mean little without a test method behind them. We agree the methods and pass levels with you up front, then collect lab reports from the mill or an independent lab before bulk starts &mdash; water column and breathability, abrasion and tear, colourfastness, UPF, hi-vis and recycled-content documentation.</p>
+        <p class="intro"><a href="testing.html">See the test methods, pass levels and documents we work to &rarr;</a></p>
       </div>
     </div>
   </section>
@@ -1438,7 +1220,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
             <div class="field"><label for="f-qty">Quantity</label><input id="f-qty" name="qty" placeholder="e.g. 5,000 m or 2,000 pcs"></div>
             <div class="field"><label for="f-date">Target delivery</label><input id="f-date" name="date" placeholder="e.g. March 2027"></div>
             <p class="err" id="f-err" hidden>Please add your name, company, a valid email and fabric details.</p>
-            <p class="consent">We use your details only to answer this enquiry. See our <a href="#privacy">Privacy Policy</a>. Tech packs and photos can be attached in the email or WhatsApp message.</p>
+            <p class="consent">We use your details only to answer this enquiry. See our <a href="privacy.html">Privacy Policy</a>. Tech packs and photos can be attached in the email or WhatsApp message.</p>
             <div class="form-foot">
               <button class="btn primary" type="submit" id="f-submit">Send my enquiry</button>
               <small id="f-hint">You can also send it on WhatsApp or by email.</small>
@@ -1487,57 +1269,7 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
     </div>
   </section>
 
-  <section class="legal" aria-label="Legal">
-    <div class="wrap">
-      <article id="privacy" aria-labelledby="privacy-h">
-        <h2 id="privacy-h">Privacy Policy</h2>
-        <span class="label">Last updated 11 November 2026</span>
-        <h3>Who we are</h3>
-        <p>Global Synctex Solutions is a textile sourcing agent based in Thane, Maharashtra, India. We are responsible for the personal data described here. Contact: <a href="mailto:vaishalik@globalsynctex.com">vaishalik@globalsynctex.com</a>.</p>
-        <h3>What we collect</h3>
-        <ul>
-          <li>Details you give us in the enquiry form, by email or on WhatsApp: name, company, email, phone, country and your fabric or product brief.</li>
-          <li>Business documents you share with us, such as tech packs, specifications and swatches.</li>
-        </ul>
-        <p>This website does not use advertising or tracking cookies. We count visits with GoatCounter, a privacy-friendly analytics service that uses no cookies and collects no personal data. The chat assistant does not store anything you type; enquiries you choose to send open in WhatsApp or email. Fonts are loaded from Google Fonts, which receives your IP address to deliver them.</p>
-        <h3>How we use it</h3>
-        <ul>
-          <li>To answer your enquiry, find suitable mills and send you quotations.</li>
-          <li>To manage samples, testing, inspection and orders you place through us.</li>
-          <li>To keep business records required by law.</li>
-        </ul>
-        <p>We do not sell your data or use it for unrelated marketing.</p>
-        <h3>Who we share it with</h3>
-        <p>We share your fabric specification with shortlisted mills, test labs and inspection partners so they can quote and work on your order. We share your name and company with a mill only when your order needs it. If we use a form or email service to receive enquiries, it processes your data on our behalf.</p>
-        <h3>How long we keep it</h3>
-        <p>Enquiry details are kept for up to 3 years after our last contact, and order records for as long as Indian tax and trade law requires.</p>
-        <h3>Your rights</h3>
-        <p>You can ask to see, correct or delete your personal data, or withdraw consent, by emailing us. We reply within 30 days. This policy is written with India&rsquo;s Digital Personal Data Protection Act, 2023 and, for visitors in the EU and UK, the GDPR in mind. If you are unhappy with our reply, you may complain to the data protection authority in your country.</p>
-        <h3>Grievance contact</h3>
-        <p>Vaishali Khairnar, Founder · <a href="mailto:vaishalik@globalsynctex.com">vaishalik@globalsynctex.com</a></p>
-      </article>
-      <article id="terms" aria-labelledby="terms-h">
-        <h2 id="terms-h">Terms of Use</h2>
-        <span class="label">Last updated 11 November 2026</span>
-        <h3>About this website</h3>
-        <p>This website gives general information about the sourcing services of Global Synctex Solutions. By using it, you accept these terms.</p>
-        <h3>Our role</h3>
-        <p>We are a sourcing agent, not a manufacturer. Fabrics and garments are produced by independent mills and factories. The scope of our service, fees and responsibilities for each project are agreed with you in writing.</p>
-        <h3>Information on this site</h3>
-        <p>Constructions, weights, test values and certifications shown here are typical examples, not offers. Prices, MOQs, lead times and specifications are binding only when confirmed in a written quotation or contract.</p>
-        <h3>Certificates and test reports</h3>
-        <p>Certificates and test reports are issued by the mill, certification body or laboratory. We share them as received and recommend that you verify them with the issuing body.</p>
-        <h3>Confidentiality</h3>
-        <p>We treat your tech packs, designs and pricing as confidential and share them only with suppliers working on your project. We are happy to sign a non-disclosure agreement.</p>
-        <h3>Intellectual property</h3>
-        <p>The text, design and logo of this website belong to Global Synctex Solutions and may not be copied without permission.</p>
-        <h3>Liability</h3>
-        <p>We take care to keep this website accurate, but we are not liable for decisions made only on the basis of its general content.</p>
-        <h3>Governing law</h3>
-        <p>These terms are governed by the laws of India, and the courts of Thane, Maharashtra have jurisdiction.</p>
-      </article>
-    </div>
-  </section>
+  
 </main>
 
 <dialog class="zoom" id="zoom" aria-label="Fabric photo">
@@ -1558,8 +1290,8 @@ h1,h2,h3{font-family:var(--display);font-stretch:100%;font-weight:500;letter-spa
       <a href="how-to-choose-textile-sourcing-agent-india.html">How to choose a sourcing agent</a>
       <a href="textile-sourcing-agent-india-commission-fees.html">Sourcing agent fees</a>
       <a href="Global_Synctex_Solutions_Company_Profile.pdf" download>Company profile (PDF)</a>
-      <a href="#privacy">Privacy Policy</a>
-      <a href="#terms">Terms of Use</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="privacy.html#terms">Terms of Use</a>
     </div>
     <span>&copy; <span id="yr">2026</span> Global Synctex Solutions · Thane, Maharashtra, India</span>
   </div>
