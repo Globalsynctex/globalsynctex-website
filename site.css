@@ -714,3 +714,7 @@ main h1{font-family:var(--display);font-weight:500;letter-spacing:-.01em;font-si
   .ws-real .ws-grid .ws-card{flex:0 0 84%;scroll-snap-align:center}
   .ws-real .swipe-hint{display:block}
 }
+
+/* menu with Sample album: keep the header as slim as before */
+.nav{gap:2px}.nav a:not(.cta){font-size:14px;padding:8px 6px}.nav a.cta{font-size:14px;padding:9px 12px;margin-left:4px}
+@media (max-width:1040px){.nav a[href$="#sustainability"]{display:none}}
